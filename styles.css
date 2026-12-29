@@ -136,3 +136,12 @@ footer a:hover{color:var(--gold)}
   .panel{position:static;width:auto;box-shadow:none;margin-top:.6rem}
   .stats{grid-template-columns:1fr 1fr;gap:2.5rem}
 }
+
+/* reverse-engineered BrainStation sections */
+.eyebrow{font-weight:700;font-size:.78rem;letter-spacing:.14em;text-transform:uppercase;color:var(--gold-ink);margin-bottom:1rem}
+.statement{background:var(--bg);max-width:64rem}
+.statement p:not(.eyebrow){font-size:clamp(1.6rem,3.2vw,2.6rem);line-height:1.22;letter-spacing:-.025em;font-weight:600;color:var(--ink)}
+.feature{background:var(--paper);display:grid;place-items:center;border-top:1px solid var(--line)}
+.feature>div{max-width:46rem}
+.feature h2{margin-bottom:1.25rem}
+.feature p:not(.eyebrow){font-size:1.2rem;color:var(--muted);margin-bottom:2rem;max-width:40rem}
